@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>JavaScript Demo</title>
+		<link rel="stylesheet" href="css/style.css"/>
+		<script src="script.js"></script> <!-- Example of calling an external JavaScript file-->
+	</head>
+	
+	<body>
+		<h1>Title</h1>
+		<h3>Subtitle</h3>
+		<p>Text Paragraph</p>
+		<!--HTML comment-->
+		
+		<script>
+		
+			document.writeln("<h3> Hello </h3>");
+			
+			document.writeln("<span> text </span>"); //Using javascript to place text onto different lines, even with span
+			document.writeln("<br>");
+			document.writeln("<span> text </span><br>");
+			document.writeln("<span> text </span>");
+			//Comment Example
+			
+			/*
+			Example of Comment block
+			*/
+			
+		</script>
+		
+		<script>
+		/*
+			var x;
+			x = 1; // Creating and then assigning variables later
+			
+			var y = 2; //Creating and assigning variables in the same line, Both methods are valid
+			
+			var result = x + y; //Adding variables together
+			document.writeln(result); //Writing a variable on the web page
+			
+			alert("The result is: " +  result); Example of an alert pop up box
+			
+			var response = confirm("Do you agree?"); //Example of a confirm box
+			alert("You chose " + response)
+			
+			var response = prompt("Type your name", "Your name here"); //Example of a prompt box
+			alert("Hello " + response);
+			
+			var number1 = prompt("Type the first number"); // Result is a string
+			var number2 = prompt("Type the second number");
+			
+			var num1 = parseInt(number1);
+			var num2 = parseInt(number2);
+			
+			var answer = num1+num2
+			alert("The result is: " + answer);
+		*/
+		
+		/*
+			var response = confirm("Do you want to provide your details?");
+			alert("Thank you, you said " + response);
+			
+			var name = prompt("Please enter your name!");
+			var email = prompt("Please enter your email");
+			var courseName = prompt("Please enter your course name!");
+			
+			alert("Your name is: " + name + ".\nYour email is: " + email + ".\nYour course name is: " + courseName);
+			
+			document.writeln("Your name is: " + name + "<br>Your email is: " + email + "<br>Your course name is: " + courseName);
+		*/
+		
+		/*
+			var number = prompt("A number: ");
+			var numericalValue = parseInt(number);
+			
+			var sum = numericalValue + 1;
+			alert(sum)
+		*/
+		
+		// Ask the user for their age
+		userAge = prompt("Please enter your age: ");
+		// Calculate the year they were born
+		var numAge = parseInt(userAge);
+		year = 2025 - numAge;
+		// Display/Alert the year they were born
+		alert("Your birth year is: " + year);
+		</script>	
+		
+	</body>
+</html>
